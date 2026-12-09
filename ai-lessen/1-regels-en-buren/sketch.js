@@ -5,6 +5,7 @@
 // Lees eerst de uitleg op de webpagina: wat een N- en M-profiel is,
 // waarom we wiskunde en Nederlands gebruiken en waar de data vandaan komt.
 //
+//
 // DE DATA IN DE CODE
 // De leerlingen staan in lijsten (onderaan dit bestand):
 //   trainWIS, trainNETL, trainProfiel: hiervan leert het model (90%)
